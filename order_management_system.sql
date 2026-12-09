@@ -1,4 +1,4 @@
-CREATE DATABASE online_shopping;
+CREATE DATABASE order_management;
 CREATE TABLE category
 (category_id INT PRIMARY KEY,
 category_name VARCHAR(60))
